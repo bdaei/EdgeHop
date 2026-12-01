@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+edgehop.log
+clipboard/
+*.pem
+.edgehop.json
+config.json
+.DS_Store
